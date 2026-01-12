@@ -4,10 +4,6 @@ A Streamlit-powered robo-advisory app that parses natural-language financial goa
 ---
 
 
-# 📟 Deployed App
-https://roboadvisor-21.streamlit.app/
-
-
 ---
 
 # 🔧 Features
